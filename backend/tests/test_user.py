@@ -14,7 +14,7 @@ def postgres():
 
 
 @pytest.fixture
-def client(tmp_path, monkeypatch):
+def client(postgres, monkeypatch):
     for key in ("DB_USER", "DB_PASSWORD", "DB_NAME", "DB_ADDR"):
         monkeypatch.setenv(key, "test")
 
