@@ -44,7 +44,7 @@ async def get_users():
                 male=user.male
             ))
 
-    return users + users
+    return users
 
 
 @router.post("/", status_code=status.HTTP_201_CREATED, response_model=int)
